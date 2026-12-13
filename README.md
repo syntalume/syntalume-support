@@ -31,7 +31,7 @@ Syntalume: Apply Recommended Experience
 
 ## Subscriptions
 
-Noir and Paper stay free. Choose Start Trial in the editor for 30 days of Pro. Dismissing the welcome message leaves your trial unstarted. Existing trial deadlines stay unchanged.
+Choose Start Trial in the editor to unlock all nine themes and tools for 30 days. Closing the welcome message leaves the trial unstarted. Existing trial deadlines stay unchanged. After the trial, you need an active subscription to continue.
 Annual plans cost $9/$12/$20 USD for 1/3/6 editor-installation activations, plus
 applicable tax. Checkout charges immediately and renews yearly until canceled.
 Paid access requires online activation and periodic validation after consent.

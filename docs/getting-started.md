@@ -4,7 +4,7 @@
 
 ## Trial and subscription
 
-Noir and Paper stay free. Choose Start Trial in the editor for 30 days of Pro. Dismissing the welcome message leaves your trial unstarted. Existing trial deadlines stay unchanged. No payment details are required. To keep Pro after the trial, choose an annual subscription at $9 for 1 activation, $12 for 3, or $20
+Choose Start Trial in the editor to unlock all nine themes and tools for 30 days. Closing the welcome message leaves the trial unstarted. Existing trial deadlines stay unchanged. After the trial, you need an active subscription to continue. No payment details are required. To keep Pro after the trial, choose an annual subscription at $9 for 1 activation, $12 for 3, or $20
 for 6, plus applicable tax. Checkout charges immediately and renews yearly until
 canceled. It does not add a second trial.
 

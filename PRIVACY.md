@@ -19,7 +19,7 @@ VS Code desktop offers optional local journey measurement in Syntalume Studio. I
 
 ## License verification
 
-Noir and Paper stay free. Choose Start Trial in the editor for 30 days of Pro. Dismissing the welcome message leaves your trial unstarted. Existing trial deadlines stay unchanged. The trial is local and requires no payment details or network request.
+Choose Start Trial in the editor to unlock all nine themes and tools for 30 days. Closing the welcome message leaves the trial unstarted. Existing trial deadlines stay unchanged. After the trial, you need an active subscription to continue. The trial is local and requires no payment details or network request.
 Paid licenses require activation and periodic online validation with Polar at
 `https://api.polar.sh/v1/customer-portal/license-keys/`.
 
