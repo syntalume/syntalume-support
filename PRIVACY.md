@@ -17,8 +17,7 @@ SDK, advertising tracker, automatic crash reporter or passive feedback submissio
 
 ## License verification
 
-New and existing users receive 30 days from the first presentation of the in-editor
-notice. The trial is local and requires no payment details or network request.
+Noir and Paper stay free. Choose Start Trial in the editor for 30 days of Pro. Dismissing the welcome message leaves your trial unstarted. Existing trial deadlines stay unchanged. The trial is local and requires no payment details or network request.
 Paid licenses require activation and periodic online validation with Polar at
 `https://api.polar.sh/v1/customer-portal/license-keys/`.
 

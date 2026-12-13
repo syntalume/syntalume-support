@@ -31,8 +31,7 @@ Syntalume: Apply Recommended Experience
 
 ## Subscriptions
 
-New and existing users receive 30 days from the first presentation of the in-editor notice.
-Closing the notice does not end that period.
+Noir and Paper stay free. Choose Start Trial in the editor for 30 days of Pro. Dismissing the welcome message leaves your trial unstarted. Existing trial deadlines stay unchanged.
 Annual plans cost $9/$12/$20 USD for 1/3/6 editor-installation activations, plus
 applicable tax. Checkout charges immediately and renews yearly until canceled.
 Paid access requires online activation and periodic validation after consent.

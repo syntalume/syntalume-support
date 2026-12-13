@@ -4,9 +4,7 @@
 
 ## Trial and subscription
 
-New users and existing Auralis/Syntalume users receive 30 full days starting when
-the in-editor notice is first presented. Closing it does not end that period. No payment details are required. After
-that, an annual subscription is required: $9 for 1 activation, $12 for 3, or $20
+Noir and Paper stay free. Choose Start Trial in the editor for 30 days of Pro. Dismissing the welcome message leaves your trial unstarted. Existing trial deadlines stay unchanged. No payment details are required. To keep Pro after the trial, choose an annual subscription at $9 for 1 activation, $12 for 3, or $20
 for 6, plus applicable tax. Checkout charges immediately and renews yearly until
 canceled. It does not add a second trial.
 
@@ -83,7 +81,7 @@ Reload VS Code after installing a local package.
 
 ## Installation Is Non-Intrusive
 
-Installing Syntalume does not automatically apply a theme or profile. The first-run notice starts your 30-day period; closing it preserves the remaining time. If access later expires, selected Syntalume appearance can fall back to editor defaults, with your selection retained for safe restoration after reactivation. To apply it, run:
+Installing Syntalume does not automatically apply a theme or profile. Opening the welcome message leaves your trial unstarted. If access later expires, selected Syntalume appearance can fall back to editor defaults, with your selection retained for safe restoration after reactivation. To apply it, run:
 
 ```text
 Syntalume: Apply Recommended Experience

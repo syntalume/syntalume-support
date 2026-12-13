@@ -40,9 +40,9 @@ Syntalume is designed to keep the default theme path low risk:
 - The paid release supports native desktop and supported remote extension
   hosts. Browser-only hosts such as vscode.dev/github.dev are not supported.
 - `Syntalume: Toggle Blame Ghosts` is disabled in untrusted or virtual workspaces and uses local `git blame` through `execFile`, never through shell string execution.
-- New and existing users receive a locally recorded 30-day period from the
-  first presentation of the in-editor notice, with no payment details or
-  network request required. Closing the notice does not end that period.
+- New and existing users receive a locally recorded 30-day period when they
+  explicitly start Pro, with no payment details or
+  network request required. Closing the welcome message leaves the trial unstarted.
 - Temporary provider or connection failures do not mean revocation. Previously
   verified paid access has a bounded 72-hour grace period, never beyond the
   known license expiry. After grace ends, unavailable verification pauses
