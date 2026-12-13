@@ -15,6 +15,8 @@ No source code, filenames, workspace paths, repository names, environment labels
 editor settings or diagnostics are uploaded for licensing. There is no analytics
 SDK, advertising tracker, automatic crash reporter or passive feedback submission.
 
+VS Code desktop offers optional local journey measurement in Syntalume Studio. It starts off. If you enable it while editor telemetry is allowed, it records the time you opt in, a subsequent trial start time, and selected setup, feature, upgrade, return and license milestones. No journey data leaves the editor. Turning it off in Studio or disabling editor telemetry clears the record.
+
 ## License verification
 
 Noir and Paper stay free. Choose Start Trial in the editor for 30 days of Pro. Dismissing the welcome message leaves your trial unstarted. Existing trial deadlines stay unchanged. The trial is local and requires no payment details or network request.
