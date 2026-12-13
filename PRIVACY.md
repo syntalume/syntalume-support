@@ -68,7 +68,11 @@ the editor installation and its configured storage:
   unwind interleaved features during General Reset.
 - Draft Icon Studio presets and saved Tune/profile choices.
 - Your license and trial records described above. Older signed keys are verified locally.
-- Two optional aggregate counters: Tune applies and shared-profile applies.
+- Eight local feature counters are enabled by default. They count Tune and shared
+  profile applications, Icon Studio applications, accessibility axis changes,
+  terminal exports, contrast repairs, font pairings and project theme assignments.
+  Studio shows the Tune and shared profile counts. The combined count determines
+  whether a review link appears. These counters are separate from opt-in journey measurement.
 - The optional JetBrains Companion stores its local choices and exact-reset
   ownership in JetBrains application/project metadata. It does not edit source
   files or transmit that metadata.

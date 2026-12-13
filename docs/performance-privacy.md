@@ -53,11 +53,13 @@ Syntalume is designed around explicit budgets and local work, not an absolute
   file is edited and project metadata is not transmitted. Licensing requests are handled separately
   by the standalone Theme’s licensing service. Exact reset fingerprints public
   scheme settings so later manual edits are preserved.
-- The Setup Dashboard can show two aggregate activity counts: explicit Tune
-  applies and shared profile recommendations you chose to apply. They contain
-  no timestamps, project names, paths, or settings; they stay in this VS Code
-  installation's local extension storage, are never transmitted, and can be
-  cleared from the dashboard at any time.
+- Eight local counters are on by default. They count Tune and shared profile
+  applications, Icon Studio applications, accessibility axis changes, terminal
+  exports, contrast repairs, font pairings and project theme assignments.
+  Studio displays the first two counts and uses the total to decide whether to
+  show a review link. Counts contain no timestamps, project names, paths or
+  settings. They never leave this installation. Turn off Local Usage Counters
+  to clear them and stop counting. Journey measurement is separate and off by default.
 - Blame Ghosts runs local `git blame` only when enabled by the user and only in trusted local workspaces. `restrictedConfigurations` keeps the blame settings from taking effect until the workspace is trusted.
 - Syntalume Doctor only checks whether optional companion CLIs are available on `PATH`, and only in trusted workspaces; it does not run formatters or linters against your source files.
 - The Setup Dashboard webview is locked down: a crypto-strong per-render nonce, `localResourceRoots: []`, `retainContextWhenHidden: false`, and a `default-src 'none'` Content-Security-Policy. It loads no external or local resources.
