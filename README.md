@@ -31,8 +31,7 @@ Syntalume: Apply Recommended Experience
 
 ## Subscriptions
 
-New and existing users receive 30 days from the first presentation of the in-editor notice.
-Closing the notice does not end that period.
+Choose Start Trial in the editor to unlock all nine themes and tools for 30 days. Closing the welcome message leaves the trial unstarted. Existing trial deadlines stay unchanged. After the trial, you need an active subscription to continue.
 Annual plans cost $9/$12/$20 USD for 1/3/6 editor-installation activations, plus
 applicable tax. Checkout charges immediately and renews yearly until canceled.
 Paid access requires online activation and periodic validation after consent.

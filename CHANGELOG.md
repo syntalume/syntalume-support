@@ -2,6 +2,13 @@
 
 # Changelog
 
+## 0.12.0 — Release candidate
+
+- Start a 30-day trial only when you choose Start Trial. Closing the welcome message leaves a new trial unstarted. Existing trial deadlines stay the same.
+- Continue after the trial with an annual subscription. All nine themes and the included tools are available during the trial.
+- Retry a rejected JetBrains activation without clearing the local record by hand. If a connection drops during activation, check the customer portal before retrying to avoid using another slot.
+- Optional VS Code usage milestones stay on your device and are off by default.
+
 ## 0.11.2 — 2026-10-03
 
 - Preserve the selected appearance during temporary licensing or storage failures. Previously verified paid access continues for up to 72 hours, capped by the confirmed subscription expiry; definitive revocation still stops access.

@@ -15,10 +15,11 @@ No source code, filenames, workspace paths, repository names, environment labels
 editor settings or diagnostics are uploaded for licensing. There is no analytics
 SDK, advertising tracker, automatic crash reporter or passive feedback submission.
 
+VS Code desktop offers optional local journey measurement in Syntalume Studio. It starts off. If you enable it while editor telemetry is allowed, it records the time you opt in, a subsequent trial start time, and selected setup, feature, upgrade, return and license milestones. No journey data leaves the editor. Turning it off in Studio or disabling editor telemetry clears the record.
+
 ## License verification
 
-New and existing users receive 30 days from the first presentation of the in-editor
-notice. The trial is local and requires no payment details or network request.
+Choose Start Trial in the editor to unlock all nine themes and tools for 30 days. Closing the welcome message leaves the trial unstarted. Existing trial deadlines stay unchanged. After the trial, you need an active subscription to continue. The trial is local and requires no payment details or network request.
 Paid licenses require activation and periodic online validation with Polar at
 `https://api.polar.sh/v1/customer-portal/license-keys/`.
 
@@ -67,7 +68,11 @@ the editor installation and its configured storage:
   unwind interleaved features during General Reset.
 - Draft Icon Studio presets and saved Tune/profile choices.
 - Your license and trial records described above. Older signed keys are verified locally.
-- Two optional aggregate counters: Tune applies and shared-profile applies.
+- Eight local feature counters are enabled by default. They count Tune and shared
+  profile applications, Icon Studio applications, accessibility axis changes,
+  terminal exports, contrast repairs, font pairings and project theme assignments.
+  Studio shows the Tune and shared profile counts. The combined count determines
+  whether a review link appears. These counters are separate from opt-in journey measurement.
 - The optional JetBrains Companion stores its local choices and exact-reset
   ownership in JetBrains application/project metadata. It does not edit source
   files or transmit that metadata.
