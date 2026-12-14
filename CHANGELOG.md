@@ -2,7 +2,14 @@
 
 # Changelog
 
-## 0.12.0 — Release candidate
+## 0.13.0
+
+- See annual pricing before your trial ends. View all plans from the existing reminders or dismiss them. No automatic charge.
+- Find your license key and activate it directly from Syntalume Studio or the JetBrains welcome flow. Use your checkout email to recover a key through My license.
+- Join an optional local 30-day study before starting a trial. Review a summary and choose whether to copy it. No automatic reporting.
+- Count foreground returns on days 7 and 14 from the observed trial start. Incomplete return windows are left unmeasured.
+
+## 0.12.0
 
 - Start a 30-day trial only when you choose Start Trial. Closing the welcome message leaves a new trial unstarted. Existing trial deadlines stay the same.
 - Continue after the trial with an annual subscription. All nine themes and the included tools are available during the trial.

@@ -3,7 +3,7 @@
 # Privacy
 
 Syntalume is local-first. Themes and icons load as editor assets, and the
-optional runtime does not collect or transmit telemetry.
+optional runtime sends no usage analytics.
 
 ## Operator and data practices
 
@@ -15,7 +15,11 @@ No source code, filenames, workspace paths, repository names, environment labels
 editor settings or diagnostics are uploaded for licensing. There is no analytics
 SDK, advertising tracker, automatic crash reporter or passive feedback submission.
 
-VS Code desktop offers optional local journey measurement in Syntalume Studio. It starts off. If you enable it while editor telemetry is allowed, it records the time you opt in, a subsequent trial start time, and selected setup, feature, upgrade, return and license milestones. No journey data leaves the editor. Turning it off in Studio or disabling editor telemetry clears the record.
+An optional local trial study is available before starting a trial. You can join in Syntalume Studio on VS Code desktop or through Tools → Syntalume Trial Study in JetBrains. It starts off. Joining is separate from starting a trial or purchasing a subscription.
+
+For 30 days from consent, the editor can record the study start, release version, a later trial start and whether you selected a theme, clicked Subscribe, activated a paid key or returned on trial days 7 and 14. VS Code also records local setup and feature milestones and requires editor telemetry permission. Earlier local records stay local and cannot be exported through this study.
+
+Nothing is uploaded. You can review the finished report and choose Copy report. The clipboard receives only the editor family, starting version, UTC week of consent and six results. No license key, installation identifier, project data or exact time goes into the report. Clipboard history or sync may retain copies. Turn off and clear removes the local study data. In VS Code, disabling editor telemetry also clears that data. Clearing the study does not affect your license or erase a copy you already made.
 
 ## License verification
 
