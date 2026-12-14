@@ -43,6 +43,13 @@ Browser-only extension hosts are outside
 this paid release. See [licensing](https://syntalume.dev/legal/licensing),
 [refunds](https://syntalume.dev/legal/refunds) and [privacy](PRIVACY.md).
 
+### Activate your subscription
+
+Find your key in [My license](https://syntalume.dev/account) using your checkout email. Use the email code to sign in to Polar. Paste only the license key into your editor.
+
+- In VS Code, run **Syntalume: Activate License** from the Command Palette.
+- In JetBrains, open **Tools → Syntalume License**, choose **License options** if prompted, then **Activate License**.
+
 ## Help Test the Next Release
 
 Syntalume (formerly Auralis) is inviting a small group of current users to test a private preview
