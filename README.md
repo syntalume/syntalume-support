@@ -1,8 +1,8 @@
 <!-- Synced from the private Syntalume source repo. Run `npm run docs:sync` before every release. -->
 
-# Syntalume Support
+# Syntalume™ Support
 
-Public docs and support hub for **Syntalume — Adaptive Themes & Icons** (formerly Auralis), published under the Marketplace publisher ID `auralis-labs`.
+Public docs and support hub for **Syntalume™ — Adaptive Themes & Icons** (formerly Auralis), published under the Marketplace publisher ID `auralis-labs`.
 
 > **Syntalume is the new name for Auralis** — same product, same themes, same listing, same update path. Existing installs upgrade in place. Current trial, subscription and appearance-recovery behavior is described below.
 
@@ -128,3 +128,9 @@ These records describe earlier releases and do not certify the current release.
 - [Publisher Verification](docs/verification.md)
 - [Domain Verification Checklist](docs/DOMAIN_VERIFICATION_CHECKLIST.md)
 - [Azure DevOps Account Path](docs/AZURE_DEVOPS_ACCOUNT_PATH.md)
+
+## Brand assets
+
+Syntalume™ wordmarks for [light backgrounds](brand/syntalume-lockup-primary-tm.svg) and [dark backgrounds](brand/syntalume-lockup-reversed-tm.svg).
+
+Syntalume™ is a trademark of Mbanwi Ventures LLC. All rights reserved.

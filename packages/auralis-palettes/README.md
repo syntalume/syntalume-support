@@ -1,6 +1,6 @@
 # @auralis-labs/palettes
 
-Versioned, generated Syntalume themes for syntax renderers, documentation, and community ports. The files are derived from the exact same source as the VS Code, JetBrains, and terminal releases.
+Versioned, generated Syntalume™ themes for syntax renderers, documentation, and community ports. The files are derived from the exact same source as the VS Code, JetBrains, and terminal releases.
 
 ```js
 const { loadTheme } = require('@auralis-labs/palettes');
