@@ -14,20 +14,12 @@ Install from the official Visual Studio Marketplace listing:
 
 - [Syntalume on the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=auralis-labs.auralis-theme-system)
 - [Open VSX](https://open-vsx.org/extension/auralis-labs/auralis-theme-system)
-- [Syntalume Theme on JetBrains Marketplace](https://plugins.jetbrains.com/plugin/32762-auralis-theme)
+- [Syntalume Theme on JetBrains Marketplace](https://plugins.jetbrains.com/plugin/32762-syntalume-theme)
 - Website: [syntalume.dev](https://syntalume.dev)
 
-After installing, run:
+**VS Code and Open VSX** · Run **Syntalume: Open Setup Dashboard**. In version 0.14.0 and later, compare all nine palettes in Studio before starting the trial. Choose **Start 30-day trial** and confirm **Start Trial**, or choose **Activate license**. Use **Review & apply theme** to see the proposed changes.
 
-```text
-Syntalume: Open Setup Dashboard
-```
-
-For the fastest first run, choose:
-
-```text
-Syntalume: Apply Recommended Experience
-```
+**JetBrains** · Open **Tools → Syntalume License** and choose **Start Pro trial** or **License options → Activate License**. Theme works without Companion.
 
 ## Subscriptions
 

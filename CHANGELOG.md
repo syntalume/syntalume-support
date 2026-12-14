@@ -2,6 +2,14 @@
 
 # Changelog
 
+## 0.14.0
+
+- Compare nine palettes on the same TypeScript sample in VS Code Studio. Previewing leaves the trial clock and settings untouched.
+- Review theme and icon changes before applying them. Use the Account tab to activate a license or recover a key.
+- Navigate Studio with the keyboard. Studio remembers the selected palette when you return from activation.
+- Open Tools → Syntalume Companion in JetBrains to check IDE compatibility and find shared controls. Theme continues to work independently.
+- Find setup, trial timing and annual pricing earlier in both marketplace listings.
+
 ## 0.13.0
 
 - See annual pricing before your trial ends. View all plans from the existing reminders or dismiss them. No automatic charge.
