@@ -2,6 +2,10 @@
 
 # Changelog
 
+## 0.14.1
+
+- Added Syntalume™ branding to the Marketplace, welcome screens and Studio Help. Existing themes, settings and licenses carry over.
+
 ## 0.14.0
 
 - Compare nine palettes on the same TypeScript sample in VS Code Studio. Previewing leaves the trial clock and settings untouched.

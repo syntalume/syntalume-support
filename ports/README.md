@@ -1,4 +1,4 @@
-# Syntalume ports
+# Syntalume™ ports
 
 Generated terminal-app palettes for every Syntalume theme, produced from the
 same color source as the VS Code extension by `scripts/build-ports.js`.
