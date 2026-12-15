@@ -2,6 +2,11 @@
 
 # Changelog
 
+## 0.14.2
+
+- Updated the VS Code, Open VSX and JetBrains listings to help you find dark, light and high contrast themes. Both Noir and Paper have High Contrast variants.
+- Simplified installation instructions for localized VS Code listings. Existing settings, themes and licenses stay the same.
+
 ## 0.14.1
 
 - Added Syntalume™ branding to the Marketplace, welcome screens and Studio Help. Existing themes, settings and licenses carry over.
