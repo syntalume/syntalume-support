@@ -34,7 +34,7 @@ universal account-level trial across different machines or editor products.
 
 1. Open VS Code.
 2. Open Extensions.
-3. Search for `Syntalume — Adaptive Themes & Icons`.
+3. Search for `Syntalume` and select the extension published by Syntalume.
 4. Install the extension with ID `auralis-labs.auralis-theme-system`.
 
 Canonical listing:
