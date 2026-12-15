@@ -2,8 +2,7 @@
 
 # Diagnostics, Feedback, and Reviews
 
-Syntalume keeps support paths visible and user-initiated. There are no first-run,
-recurring, or promotional review prompts.
+Reviews are optional. Syntalume never opens a review page automatically or asks for a particular rating. In JetBrains, the day 14 tip can offer **Feedback options** if you use a Syntalume theme and saw an earlier tip. Review the destination before choosing whether to continue.
 
 ## Copy sanitized diagnostics
 
@@ -61,4 +60,4 @@ of delivered value: applying Tune, a shared profile, an Icon Studio preset, an
 accessibility status axis, a font pairing, a contrast repair, a terminal
 export, or a project theme. The counters are anonymous totals stored only in
 local extension state (`auralis.localUsageCounters.enabled` disables them and
-clears the stored counts), and nothing ever prompts you to review.
+clears the stored counts). Studio can offer **Feedback options** after local use. Choose to write a review, report an issue or dismiss the choice.
