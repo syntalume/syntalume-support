@@ -2,6 +2,13 @@
 
 # Changelog
 
+## 0.15.0
+
+- Compare all nine Studio palettes on TypeScript, Kubernetes YAML or Terraform examples in VS Code. Starting a trial and applying a theme remain separate choices.
+- Find setup instructions after starting a trial. Existing reminders can use the name of a Syntalume theme locally. Trial deadlines, annual pricing and paid access stay the same.
+- Share an honest review if you choose. No rating is required and no feedback is sent automatically.
+- Checkout links include fixed labels for the editor or website and where you chose to view plans. They exclude your code, theme, trial dates, installation ID and license key.
+
 ## 0.14.2
 
 - Updated the VS Code, Open VSX and JetBrains listings to help you find dark, light and high contrast themes. Both Noir and Paper have High Contrast variants.

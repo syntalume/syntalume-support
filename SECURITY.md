@@ -36,7 +36,7 @@ Syntalume is designed to keep the default theme path low risk:
 - Optional usage counters store only fixed aggregate counts in VS Code local
   extension storage. Users can disable and clear them; they are never sent.
 - Diagnostics and feedback are user-initiated, sanitized previews. Syntalume
-  never submits a report or opens a review prompt automatically.
+  never submits a report or opens a review page automatically.
 - The paid release supports native desktop and supported remote extension
   hosts. Browser-only hosts such as vscode.dev/github.dev are not supported.
 - `Syntalume: Toggle Blame Ghosts` is disabled in untrusted or virtual workspaces and uses local `git blame` through `execFile`, never through shell string execution.

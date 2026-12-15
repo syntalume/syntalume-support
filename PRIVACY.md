@@ -3,7 +3,7 @@
 # Privacy
 
 Syntalume is local-first. Themes and icons load as editor assets, and the
-optional runtime sends no usage analytics.
+runtime sends no passive usage analytics.
 
 ## Operator and data practices
 
@@ -107,10 +107,11 @@ for a signal-specific snooze—not the raw label.
 
 ## User-initiated links and feedback
 
-Syntalume never submits feedback or opens a review prompt automatically. When you
-choose a support, review, font, Marketplace, or companion-extension action, it
-shows the relevant destination or payload first and then asks the editor to
-open that link in your browser. Any information you submit is governed by the
+When you open a checkout link, Polar receives fixed labels identifying the editor or website and where you chose to view plans. Website links may also include an approved campaign and referring channel. Polar can associate those labels with checkout sessions, orders and subscriptions. The labels contain no license key, installation ID, project data, theme selection or trial dates. Syntalume does not save campaign labels in cookies or local storage.
+
+A trial reminder can mention the name of a bundled theme in use. The name stays in the editor. Feedback is optional. VS Code stores whether you already opened feedback options locally.
+
+Syntalume never submits feedback or opens a review page automatically. A JetBrains trial tip may offer feedback options. You can preview the review and support destinations before opening them. In VS Code, you can inspect the review destination before opening it. Any information you submit is governed by the
 destination's privacy terms.
 
 ## Questions

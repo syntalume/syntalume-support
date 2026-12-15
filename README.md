@@ -19,7 +19,7 @@ Install from the official Visual Studio Marketplace listing:
 
 **VS Code and Open VSX** · Run **Syntalume: Open Setup Dashboard**. In version 0.14.0 and later, compare all nine palettes in Studio before starting the trial. Choose **Start 30-day trial** and confirm **Start Trial**, or choose **Activate license**. Use **Review & apply theme** to see the proposed changes.
 
-**JetBrains** · Open **Tools → Syntalume License** and choose **Start Pro trial** or **License options → Activate License**. Theme works without Companion.
+**JetBrains** · Open **Tools → Syntalume License** and choose **Start Pro trial** or **License options → Activate License**. Then select a theme under **Settings → Appearance & Behavior → Appearance**. Theme works without Companion.
 
 ## Subscriptions
 

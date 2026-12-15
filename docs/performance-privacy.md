@@ -36,7 +36,7 @@ Syntalume is designed around explicit budgets and local work, not an absolute
 
 ## Privacy
 
-- No telemetry.
+- No passive telemetry. Opening checkout shares fixed editor or website and link placement labels with Polar. These exclude your code, license key, theme and trial dates.
 - Paid licenses are periodically verified with Polar in the background; project data is not sent.
 - Trial use is checked locally. Paid access requires online activation and
   periodic validation after consent. A previously verified license can continue
@@ -45,7 +45,7 @@ Syntalume is designed around explicit budgets and local work, not an absolute
   [Privacy](https://syntalume.dev/legal/privacy).
 - No secret scanning.
 - No source upload.
-- No passive review or feedback prompts. Support links run only when you choose
+- Reviews are optional. Support links run only when you choose
   them and let you inspect the copied or prefilled payload before submitting.
 - The optional JetBrains Companion reads `.syntalume/profile.json` first, with
   `.auralis/profile.json` as a legacy fallback, only when you inspect or apply it. Accepted appearance values are stored in normal local

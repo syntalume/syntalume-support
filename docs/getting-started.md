@@ -61,7 +61,7 @@ The public, approved Syntalume Theme listing for JetBrains IDEs is:
 
 - https://plugins.jetbrains.com/plugin/32762-syntalume-theme
 
-After installation, open **Tools → Syntalume License**. Choose **Start Pro trial** for 30 days of access or **License options → Activate License** if you already subscribe. Select your palette under **Settings → Appearance & Behavior → Appearance**. In Theme 0.14.0 and later, **Tools → Syntalume Companion** explains compatibility and shared access.
+After installation, open **Tools → Syntalume License**. Choose **Start Pro trial** for 30 days of access or **License options → Activate License** if you already subscribe. After you start a trial in 0.15.0 or later, select **Choose theme**. You can always find your palette under **Settings → Appearance & Behavior → Appearance**. In Theme 0.14.0 and later, **Tools → Syntalume Companion** explains compatibility and shared access.
 
 The standalone theme plugin carries all nine palettes, editor schemes,
 Islands-aware surfaces, and Syntalume icon substitutions with its own small licensing runtime. It does not require Companion. Syntalume Companion is a separate optional plugin
@@ -99,9 +99,9 @@ object keys; later manual edits and unrelated additions win.
 
 In VS Code with Syntalume 0.14.0 or later, open the Command Palette and run **Syntalume: Open Setup Dashboard**.
 
-1. Compare all nine themes on the same sample in Studio. Previewing leaves your trial and settings unchanged.
+1. Compare all nine themes on the same sample in Studio. In 0.15.0 and later, switch between TypeScript, Kubernetes YAML and Terraform. Previewing leaves your trial and settings unchanged.
 2. Choose **Start 30-day trial** and confirm **Start Trial**, or choose **Activate license** if you already subscribe. To recover a key, open [My license](https://syntalume.dev/account) with your checkout email.
-3. Choose **Review & apply theme** to see the settings that will change. Check the icon choices before confirming.
+3. If the review did not open after you started your trial, select a palette and choose **Review & apply theme** to see the settings that will change. Check the icon choices before confirming.
 
 For a complete preset, **Syntalume: Apply Recommended Experience** applies Botanica, file and product icons, bracket guides, semantic highlighting and the balanced infrastructure profile.
 
