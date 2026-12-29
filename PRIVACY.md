@@ -81,10 +81,10 @@ the editor installation and its configured storage:
   ownership in JetBrains application/project metadata. It does not edit source
   files or transmit that metadata.
 
-The counters contain no timestamps, project or workspace identifiers, paths,
+The eight feature counters contain no timestamps, project or workspace identifiers, paths,
 labels, or setting values. They are never transmitted. You can disable and
-clear them from the Setup Dashboard, and `Syntalume: Reset Syntalume Settings`
-clears Syntalume-owned runtime state.
+clear them from the Setup Dashboard or clear them with
+`Syntalume: Reset Syntalume Settings`.
 
 Edit Heatmap data stays in memory for the current session. Environment Guard
 derives a severity locally from the active Git branch, Kubernetes context, and
@@ -109,10 +109,34 @@ for a signal-specific snooze—not the raw label.
 
 When you open a checkout link, Polar receives fixed labels identifying the editor or website and where you chose to view plans. Website links may also include an approved campaign and referring channel. Polar can associate those labels with checkout sessions, orders and subscriptions. The labels contain no license key, installation ID, project data, theme selection or trial dates. Syntalume does not save campaign labels in cookies or local storage.
 
-A trial reminder can mention the name of a bundled theme in use. The name stays in the editor. Feedback is optional. VS Code stores whether you already opened feedback options locally.
+A trial reminder can mention the name of a bundled theme in use. The name
+stays in the editor. VS Code stores locally whether you opened Feedback options.
 
-Syntalume never submits feedback or opens a review page automatically. A JetBrains trial tip may offer feedback options. You can preview the review and support destinations before opening them. In VS Code, you can inspect the review destination before opening it. Any information you submit is governed by the
-destination's privacy terms.
+Feedback is optional. You can preview the review or support link before
+opening it. Syntalume never opens it or submits anything automatically.
+The destination's privacy terms apply when you visit it.
+
+### Feedback invitations in 0.15.1
+
+VS Code desktop and JetBrains can invite trial and paid users to share
+feedback after seven days of active use. With a bundled theme selected,
+Syntalume checks for interaction in the focused editor. It keeps a count
+capped at seven and the most recent UTC day on this device. It saves no
+keystrokes, cursor locations, file contents, theme names, identifiers or
+history of individual sessions for this purpose. Remote and browser VS Code
+hosts skip this check.
+
+During a trial, the UTC day of the first invitation replaces the count.
+Closing it without choosing an action allows one follow-up on trial day
+21 or 22, at least seven UTC days later. After the final invitation or
+any action, the editor keeps a completion or opt-out marker. The invitation
+feature stores no rating or feedback. Its records stay on the device,
+separate from the optional trial study and licensing records.
+
+Choose **Don’t ask again** or **Dismiss reminders** to stop invitations.
+In VS Code, disabling Local Usage Counters or resetting Syntalume settings
+clears the active-day count and preserves your opt-out. You can still use
+the manual review and support links.
 
 ## Questions
 

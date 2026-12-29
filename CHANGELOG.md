@@ -2,6 +2,11 @@
 
 # Changelog
 
+## 0.15.1
+
+- After seven active days with a Syntalume theme, VS Code desktop and JetBrains can invite you to leave an honest review or send feedback. Choose **Don’t ask again** to stop invitations. If you close the first invitation during a trial, you may see one follow-up on trial day 21 or 22.
+- This replaces the JetBrains day 14 feedback offer. Invitation timing stays on your device and is independent of the optional study. Nothing opens or posts automatically.
+
 ## 0.15.0
 
 - Compare all nine Studio palettes on TypeScript, Kubernetes YAML or Terraform examples in VS Code. Starting a trial and applying a theme remain separate choices.

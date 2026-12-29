@@ -2,7 +2,39 @@
 
 # Diagnostics, Feedback, and Reviews
 
-Reviews are optional. Syntalume never opens a review page automatically or asks for a particular rating. In JetBrains, the day 14 tip can offer **Feedback options** if you use a Syntalume theme and saw an earlier tip. Review the destination before choosing whether to continue.
+Reviews are optional. Syntalume welcomes honest feedback, never asks for a particular rating and never posts on your behalf.
+
+## Feedback invitations in 0.15.1
+
+During a trial or paid subscription, you may see a small, non-blocking invitation
+after using a Syntalume theme on seven distinct days. The days can be spread
+out. Each day starts at midnight UTC. Leaving an editor open and idle does
+not count. VS Code counts keyboard or mouse selections in the focused editor.
+JetBrains counts mouse clicks or cursor movement from your input in the
+focused editor. Remote and browser VS Code hosts skip automatic invitations.
+
+- **Leave a review** shows the marketplace link for your editor.
+- **Send feedback** shows the link to the public GitHub issue tracker.
+- **Don’t ask again** stops invitations on this installation. You can still
+  open the review and support links yourself.
+
+Choosing any of these actions ends the invitations, even if you cancel the
+link preview. Only open a link if you want to continue. Reviews and issues
+are public, so leave out private code, license keys and personal details.
+
+If you close the invitation without choosing an action, you may get one
+follow-up during an active trial, after 21 or 22 days have elapsed. It must
+be at least seven UTC days since the first invitation. Paid users receive no
+follow-up. Invitations stop before day 23 of a trial and skip days when you
+see a trial reminder. Choosing **Dismiss reminders** also stops invitations.
+
+In VS Code, opening **Feedback options** in Studio already counts as a
+response. Turn off **Local Usage Counters** to clear the active-day count
+and prevent automatic invitations. In JetBrains, the new invitation replaces
+the day 14 feedback offer. You can also visit
+[JetBrains Marketplace reviews](https://plugins.jetbrains.com/plugin/32762-syntalume-theme/reviews)
+or the [support hub](https://github.com/syntalume/syntalume-support/issues)
+at any time.
 
 ## Copy sanitized diagnostics
 
@@ -48,16 +80,13 @@ Syntalume: Review Syntalume
 
 Copy Shareable Setup previews and then copies a small JSON object containing only the
 active Syntalume theme/icon choices and optional Tune, Rhythm, and Guard state.
-Review Syntalume previews the exact review URL before it opens, and routes to
-the registry your editor installs from: genuine VS Code opens the official
-VS Code Marketplace review page, while VSCodium, code-server, and other
-Open VSX-based hosts open the Open VSX review page. Both actions occur only
-when you run the command.
+Review Syntalume previews the exact review URL before you choose whether to
+open it. VS Code opens the VS Code Marketplace review page. VSCodium,
+code-server and other Open VSX-based hosts use the Open VSX review page.
 
-The quiet review entries in the Setup Dashboard and the Syntalume menu appear
-only after this installation has recorded at least one locally counted moment
-of delivered value: applying Tune, a shared profile, an Icon Studio preset, an
-accessibility status axis, a font pairing, a contrast repair, a terminal
-export, or a project theme. The counters are anonymous totals stored only in
-local extension state (`auralis.localUsageCounters.enabled` disables them and
-clears the stored counts). Studio can offer **Feedback options** after local use. Choose to write a review, report an issue or dismiss the choice.
+The Setup Dashboard and Syntalume menu also show a review shortcut after
+you use Tune, apply a shared profile, set up an Icon Studio preset, change
+an accessibility status axis, apply a font pairing, repair contrast, export
+a terminal theme or assign a project theme. These feature counts stay on
+your device. Set `auralis.localUsageCounters.enabled` to false to disable
+and clear them. You can still use the review command.
